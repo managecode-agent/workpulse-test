@@ -1,0 +1,11 @@
+Django>=4.2,<5
+djangorestframework>=3.14
+djangorestframework-simplejwt>=5.3
+dj-database-url>=2.2
+psycopg[binary]>=3.1
+python-dotenv>=1.0
+# Supabase client will be used in Step 5
+supabase>=2.4
+django-cors-headers>=4.5
+
+
